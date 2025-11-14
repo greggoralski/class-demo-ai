@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humber Cakes</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
+    ></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+        <h1 class="logo">Humber Cakes</h1>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-container">
+          <!-- Left Side: Flower Illustration Card -->
+          <div class="illustration-card">
+            <model-viewer
+              src="assets/chair-blue.glb"
+              alt="blue chair"
+              class="main-model"
+              ar
+              camera-controls
+              touch-action="pan-y"
+            ></model-viewer>
+          </div>
+
+          <!-- Right Side: Welcome Text -->
+          <div class="welcome-content">
+            <h2 class="welcome-title">Welcome to Humber Cakes</h2>
+            <div class="welcome-text">
+              <p>
+                Handcrafted cakes made with love and the finest ingredients. At
+                Humber Cakes, we believe every celebration deserves something
+                special. Our master bakers combine traditional techniques with
+                modern creativity to bring you cakes that are as beautiful as
+                they are delicious.
+              </p>
+              <p>
+                From elegant wedding cakes to fun birthday creations, we work
+                closely with you to design the perfect cake for your occasion.
+                Using only premium, locally-sourced ingredients, we ensure every
+                slice is a moment to remember. Whether you're planning a grand
+                celebration or a intimate gathering, let Humber Cakes make your
+                sweet dreams come true.
+              </p>
+            </div>
+            <button class="cta-button">Change model</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cake Gallery Section -->
+      <section class="gallery-section">
+        <div class="gallery-container">
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img
+                src="assets/macaron-cake.jpeg"
+                alt="Green macaron cake with gold leaf accents"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="assets/pear-cake.jpeg"
+                alt="Green macaron cake with gold leaf accents"
+              />
+            </div>
+            <div class="gallery-item">
+              <img src="assets/3cakes.jpeg" alt="Beautiful cake creation" />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="assets/macaron-cake.jpeg"
+                alt="Beautiful cake creation"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Humber Cakes</h3>
+            <p>Handcrafted with love and the finest ingredients</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: info@humbercakes.com</p>
+            <p>Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Humber Cakes. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
